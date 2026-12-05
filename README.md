@@ -78,8 +78,8 @@ Sou **Analista de BI & Dados na Capital Empreendedor**, fintech de crédito para
 ## 📈 Estatísticas
 
 <div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=PedrosoY&show_icons=true&theme=transparent&count_private=true&hide_border=true&locale=pt-br"/>
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PedrosoY&layout=compact&theme=transparent&hide_border=true&locale=pt-br"/>
+  <img height="170" src="https://streak-stats.demolab.com?user=PedrosoY&locale=pt_BR&theme=transparent&hide_border=true"/>
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=PedrosoY&theme=transparent"/>
 </div>
 
 ---
